@@ -10,12 +10,12 @@ Each dungeon begins as a "sentence", such as `start -> blank -> blank -> end`. T
 This procedure defines the dungeon as a series of sequential discrete rooms constructed with player enjoyment in mind from start to finish. For instance, combat encounters generally cannot exist in consecutive rooms, boss rooms must be at the end of the dungeon and followed by a treasure room, and many rooms cannot be placed at dead-ends. This is dramatically distinct from vanilla structure generation such as with Nether Fortresses or Strongholds, which are purely random.
 
 ## 2 - Graph Organising
-The resulting "graph" structure is then organised on a two-dimensional grid, prioritising navigable passages between connected rooms, and reduced in separation (a process referred to as "scrunching") until rooms are as physically proximal as possible without compromising intervening passageways.
+The resulting "graph" structure is then organised on a two-dimensional grid, prioritising navigable passages between connected rooms, and reduced in separation (a process referred to as "scrunching") until rooms are as physically proximal as possible without compromising intervening passageways. This phase is also when each room is given its dimensions, according to its type, which significantly impacts the resulting arrangement.
 
 This serves to minimise the amount of time players spend moving from one room to the next, ensuring their delve into each dungeon has minimal unintended downtime.
 
 ## 3 - Wave-Function Collapse
-Lastly, the "blueprint" for each room and passageway is converted into an individual tile grid. Each room provides its own tile set, which is then used to populated the tile grid with a series of 2x2x2 structures to create a suitable environment for each room. Similar to the generative grammar, each tile has conditions that control where it can exist in the tile grid and relative to other existing tiles.
+Lastly, the "blueprint" for each room and passageway is converted into an individual tile grid. Each room provides its own tile set, which is then used to populated the tile grid with a series of 2x2x2 structures to create a suitable environment for each room. Similar to the generative grammar, each tile has conditions that control where it can exist in the tile grid and relative to other existing tiles. The result is that rooms are seldom alike, as there are hundreds to thousands of placement differences that serve to distinguish each one even if they share the same tile set.
 
 Once the tile grid is fully populated, the structures are then spawned into the world with single-block-deep exterior "shell" to discourage players from simply mining directly into the dungeon haphazardly.
 
