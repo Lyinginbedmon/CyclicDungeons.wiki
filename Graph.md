@@ -1,1 +1,12 @@
 The graph organisation phase takes the dungeon structure created by the grammar system and, predictably, organises it onto a 2D grid to determine the actual physical relationship between different rooms. It then contracts the rooms together as much as possible without causing conflicts such as rooms colliding or inappropriately connecting paths inbetween them.
+
+# Arranging
+
+# Error Detection
+A number of different conditions result in an error that prevents further operations on the dungeon layout. The most common are as follows:
+* The boundaries of any two rooms are less than one tile-width apart (either contacting or directly overlapping)
+* Any room intersects a path that it is not itself connected to
+* Any path is less than one tile-width apart from any path that it does not share a connection with at the same depth into the dungeon (ie. an unintended shortcut)
+
+# Scrunching
+"Scrunching" is the process by which passageways between rooms in the dungeon are shortened, to ensure that players don't have excessive periods inbetween rooms. The ideal is that a path exists as just one singular tile, namely the intervening doorway, between the two rooms it connects.
