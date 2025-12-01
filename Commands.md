@@ -1,0 +1,1 @@
+Cyclic Dungeons provides the `/cydun` command as a means of evaluating and trialling different dungeon generations.
