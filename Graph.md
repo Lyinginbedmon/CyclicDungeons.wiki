@@ -1,0 +1,1 @@
+The graph organisation phase takes the dungeon structure created by the grammar system and, predictably, organises it onto a 2D grid to determine the actual physical relationship between different rooms. It then contracts the rooms together as much as possible without causing conflicts such as rooms colliding or inappropriately connecting paths inbetween them.
