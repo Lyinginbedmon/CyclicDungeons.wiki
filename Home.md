@@ -9,7 +9,7 @@ Each dungeon begins as a "sentence", such as `start -> blank -> blank -> end`. T
 
 This procedure defines the dungeon as a series of sequential discrete rooms constructed with player enjoyment in mind from start to finish. For instance, combat encounters generally cannot exist in consecutive rooms, boss rooms must be at the end of the dungeon and followed by a treasure room, and many rooms cannot be placed at dead-ends. This is dramatically distinct from vanilla structure generation such as with Nether Fortresses or Strongholds, which are purely random.
 
-## 2 - [Graph Organising](https://github.com/Lyinginbedmon/CyclicDungeons/wiki/Graphs)
+## 2 - [Graph Organising](https://github.com/Lyinginbedmon/CyclicDungeons/wiki/Graph)
 The resulting "graph" structure is then organised on a two-dimensional grid, prioritising navigable passages between connected rooms, and reduced in separation (a process referred to as "scrunching") until rooms are as physically proximal as possible without compromising intervening passageways. This phase is also when each room is given its dimensions, according to its type, which significantly impacts the resulting arrangement.
 
 This serves to minimise the amount of time players spend moving from one room to the next, ensuring their delve into each dungeon has minimal unintended downtime.
