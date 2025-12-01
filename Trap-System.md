@@ -3,7 +3,7 @@ In order to ensure that interesting and engaging mechanisms can be reliably cons
 All blocks in the trap system are generally part of one of two categories: Sensors (which detect things in the world and provide their information to the system) and Actors (which change the world in one form of another to provide the actual observable function of the trap). Blocks must be wired together to pass information to one another, so adjacent rooms seldom share blocks between one another (as the traps of each room are generated individually).
 
 # Sensors
-Sensors emit signals in response to discernible factors in their vicinity. In most cases they can also be placed on any surface and do not break if that surface is removed. Most sensors emit linear signals ranging from 0 to 15 depending on how their status, but are treated as "active" by most actor blocks as long as their signal is greater than 0.
+Sensors emit signals in response to discernible factors in their vicinity. In most cases they can also be placed on any surface and do not break if that surface is removed. Most sensors emit linear signals ranging from 0 to 15 depending on their status, but are treated as "active" by most actor blocks as long as their signal is greater than 0.
 
 ## Collision Sensor
 The Collision Sensor is very akin to a pressure plate in vanilla redstone, emitting a constant signal of 15 whenever a player's bounding box contacts its own.
