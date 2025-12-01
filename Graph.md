@@ -4,9 +4,9 @@ The graph organisation phase takes the dungeon structure created by the grammar 
 
 # Error Detection
 A number of different conditions result in an error that prevents further operations on the dungeon layout. The most common are as follows:
-* The boundaries of any two rooms are less than one tile-width apart (either contacting or directly overlapping)
-* Any room intersects a path that it is not itself connected to
-* Any path is less than one tile-width apart from any path that it does not share a connection with at the same depth into the dungeon (ie. an unintended shortcut)
+* **Collision**: The boundaries of two or more rooms are less than one tile-width apart directly overlapping
+* **Tunnel**: A room intersects a path that it is not itself connected to
+* **Intersection**: A path is less than one tile-width apart from any path that it does not share a connection with at the same depth into the dungeon (ie. an unintended shortcut)
 
 # Scrunching
 "Scrunching" is the process by which passageways between rooms in the dungeon are shortened, to ensure that players don't have excessive periods inbetween rooms. The ideal is that a path exists as just one singular tile, namely the intervening doorway, between the two rooms it connects.
