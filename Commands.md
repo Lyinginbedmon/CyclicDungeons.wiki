@@ -12,4 +12,4 @@ The preview command generates a dungeon to show to the player. It can be given e
 
 # `/cydun generate [size] [position]`
 
-As may be presumed, the generate command actually generates a dungeon in the world, based on the given size (ie. minimum number of rooms, as with `preview`) and position. This includes all features, including the exterior shell of the dungeon.
+As may be presumed, the generate command actually generates a dungeon in the world, based on the given size (ie. minimum number of rooms, as with `preview`) and position. This includes all features, including the exterior shell of the dungeon. This is currently the only way to actually make a dungeon generate.
