@@ -1,0 +1,1 @@
+Once a dungeon has been through the graph organisation process, it's time to actually generate it. For most rooms, this is applied through a generative process called "wave-function collapse" using a tile set defined by the type of room it is in as well as other aesthetic properties of the dungeon itself.
