@@ -38,6 +38,11 @@ One of the more archetypal dungeon traps, the swinging blade is a rotating sharp
 Pit is a solution to the problem of providing players with dangerous falls without grossly exaggerating the height/depth of the room. Whilst a player is contacting at least one Pit block, they continually take 4 points of falling damage, similar to being sufficiently under the world. This is slow enough that savvy players can concoct a way to save themselves, whilst still providing a substantive risk to falling into a pit.
 
 ## Trap Logic Block
+Some traps necessitate greater logic than simple on/off effects whenever any sensor is triggered. This is planned to be managed by wiring the sensors and actors to a Trap Logic block, but this is currently unimplemented. At present, the block instead serves as a direct relay, allowing wires to extend beyond the 32-block limit dictated by the Wiring Gun.
 
 # For Map Makers
 For the aid of adventure map makers who may wish to take advantage of the trap system, the mod also provides the Wiring Gun item. Holding this item allows the player to see as well as modify how trap blocks are wired together.
+
+To wire two objects together, right click the origin of a signal first (usually a sensor or logic block), then right click the recipient of signal (either a logic block or actor). If the recipient block is not wireable, or you are sneaking, the wiring operation will instead be cancelled. Blocks to be wired together must be within 32 blocks of one another.
+
+To remove all wires from a recipient block, right click it whilst sneaking with the wiring gun.
