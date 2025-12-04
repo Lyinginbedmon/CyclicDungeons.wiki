@@ -43,6 +43,6 @@ Some traps necessitate greater logic than simple on/off effects whenever any sen
 # For Map Makers
 For the aid of adventure map makers who may wish to take advantage of the trap system, the mod also provides the Wiring Gun item. Holding this item allows the player to see as well as modify how trap blocks are wired together.
 
-To wire two objects together, right click the origin of a signal first (usually a sensor or logic block), then right click the recipient of signal (either a logic block or actor). If the recipient block is not wireable, or you are sneaking, the wiring operation will instead be cancelled. Blocks to be wired together must be within 32 blocks of one another.
+To wire two objects together, right click the origin of a signal first (usually a sensor or logic block), then right click the recipient of the signal (either a logic block or actor). If the recipient block is not wireable, or you are sneaking, the wiring operation will instead be cancelled. Blocks to be wired together must be within 32 blocks of one another.
 
 To remove all wires from a recipient block, right click it whilst sneaking with the wiring gun.
