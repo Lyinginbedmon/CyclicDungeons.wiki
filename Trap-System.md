@@ -29,6 +29,9 @@ Hatches can be greatly likened to trapdoors, with the key exceptions that they i
 ## Redstone Emitter
 As the name suggests, when activated the Redstone Emitter emits a redstone signal, allowing the trap system to interact with vanilla redstone mechanics. If paired directly to a Redstone Sensor, this also allows for a rudimentary form of wireless redstone.
 
+## Swinging Blade
+One of the more archetypal dungeon traps, the swinging blade is a rotating sharp-edged weapon that, when activated, swings from one side of its mounting bracket to the other along an axis, striking targets up to 2 blocks away from the mounting bracket in an arc. Unlike most traps, it is edge-triggered, meaning that it only swings once as long as it is activated. Once deactivated, it can be activated again to create another swing.
+
 # Miscellaneous
 
 ## Pit
