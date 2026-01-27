@@ -7,6 +7,9 @@ Tiles are defined in datapacks as individual JSON files with some or all of the 
 A string representing the unique registry ID of the tile, such as `"id": "cydun:pristine_floor"`. This can be completely distinct from the filename itself.
 
 ## conditions
+This array defines one or more [conditions](https://github.com/Lyinginbedmon/CyclicDungeons/wiki/Tile-Conditions) that must be met for the specified tile to be placed in a given position. There are a wide variety of conditions available, many of which can be further configured and combined to create more complex criteria.
+
+For example, the `"cydun:on_bottom"` condition requires that there be no positions in the current room beneath the evaluated position, and the `{ "id": "cydun:non_adjacent", "condition": { "id": "cydun:has_tag", "set": { "cydun:damp" } } }` condition requires that the position not be adjacent to any tile with the `cydun:damp` tile tag.
 
 ## tags
 An optional array of strings defining tile tags to which this tile belongs, such as `"tags": [ "cydun:solid_flooring", "cydun:damp" ]`. Tile tags are used when evaluating tile predicates, similar to entity, block, or item tags in vanilla Minecraft.
